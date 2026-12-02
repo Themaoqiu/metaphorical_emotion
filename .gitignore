@@ -23,3 +23,13 @@ tests/
 checkpoints/
 saves/
 results/
+
+# Downloaded datasets (one folder per dataset); never commit images
+data/*/
+
+# Local credentials (never commit)
+.secrets/
+
+# h200 kit submission receipts
+jobs/h200-kit/runs/
+jobs/h200-kit/
